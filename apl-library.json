@@ -3,7 +3,7 @@
  "package": "rtdl_num_embeddings",
  "version": "1.0.0",
  "title": "مكتبة rtdl_num_embeddings للغة APL",
- "description": "مكتبة rtdl_num_embeddings للغة APL. كلمات عربية للغة APL تلف حزمة rtdl_num_embeddings.",
+ "description": "تضمينات الأعمدة الرقمية في الشبكات الجدولية بأسماء عربية: الدورية والتمثيل.",
  "entry": "rtdl_num_embeddings_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
